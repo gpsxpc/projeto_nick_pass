@@ -1,0 +1,24 @@
+{
+  "name": "SecGen — Gerador de Senhas Seguras",
+  "short_name": "SecGen",
+  "description": "Gerador online de senhas fortes e nicknames únicos com entropia criptográfica real. 100% client-side.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080812",
+  "theme_color": "#7c3aed",
+  "lang": "pt-BR",
+  "orientation": "portrait-primary",
+  "categories": ["security", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "author": {
+    "name": "gpsxpc",
+    "url": "https://github.com/gpsxpc"
+  }
+}

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Log de auditoria local (não versionar senhas geradas)
+credential_audit.log
+*.log
+
+# Vercel
+.vercel/
+
+# Editores e SO
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node (caso use tooling futuro)
+node_modules/
+npm-debug.log*

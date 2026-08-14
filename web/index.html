@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ══ SEO PRIMÁRIO ══ -->
+  <title>SecGen — Gerador de Identidades e Senhas Seguras | nickpass.vercel.app</title>
+  <meta name="description" content="Gere senhas fortes e nicknames únicos com entropia criptográfica real usando crypto.getRandomValues(). 100% client-side — seus dados nunca saem do seu browser. Ferramenta gratuita de segurança digital criada por @gpsxpc." />
+  <meta name="keywords" content="gerador de senhas, senhas seguras, senha forte, nicknames únicos, entropia criptográfica, password generator, segurança digital, gerador online, senhas aleatórias" />
+  <meta name="author" content="gpsxpc" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://nickpass.vercel.app/" />
+
+  <!-- ══ OPEN GRAPH (WhatsApp, LinkedIn, Facebook) ══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SecGen" />
+  <meta property="og:title" content="SecGen — Gerador de Identidades e Senhas Seguras" />
+  <meta property="og:description" content="Gere senhas fortes e nicknames únicos com entropia criptográfica real. 100% gratuito, 100% privado — seus dados nunca saem do seu browser." />
+  <meta property="og:url" content="https://nickpass.vercel.app/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://nickpass.vercel.app/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SecGen — Gerador de Identidades e Senhas Seguras, por @gpsxpc" />
+
+  <!-- ══ TWITTER / X CARD ══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SecGen — Gerador de Senhas Seguras" />
+  <meta name="twitter:description" content="Gere senhas fortes e nicknames únicos com entropia criptográfica real. 100% privado e gratuito." />
+  <meta name="twitter:image" content="https://nickpass.vercel.app/og-image.jpg" />
+  <meta name="twitter:creator" content="@gpsxpc" />
+  <meta name="twitter:site" content="@gpsxpc" />
+
+  <!-- ══ PWA / THEME ══ -->
+  <meta name="theme-color" content="#080812" />
+  <meta name="application-name" content="SecGen" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="SecGen" />
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- ══ JSON-LD SCHEMAS (SEO + GEO) ══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://nickpass.vercel.app/#app",
+        "name": "SecGen — Gerador de Identidades e Senhas Seguras",
+        "alternateName": "NickPass",
+        "description": "Ferramenta web gratuita para geração de senhas criptograficamente seguras e nicknames únicos. Utiliza a API nativa crypto.getRandomValues() do browser para máxima segurança. 100% client-side, sem coleta de dados.",
+        "url": "https://nickpass.vercel.app/",
+        "applicationCategory": "SecurityApplication",
+        "applicationSubCategory": "Password Manager",
+        "operatingSystem": "Web Browser",
+        "browserRequirements": "Requires JavaScript and Web Crypto API",
+        "inLanguage": "pt-BR",
+        "isAccessibleForFree": true,
+        "datePublished": "2026-03-30",
+        "dateModified": "2026-08-13",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "featureList": [
+          "Geração de senhas com entropia criptográfica real",
+          "Geração de nicknames semânticos únicos",
+          "Charset dinâmico configurável (minúsculas, maiúsculas, números, especiais)",
+          "Controle de comprimento de 8 a 64 caracteres",
+          "Indicador de força da senha baseado em entropia de Shannon",
+          "Log de auditoria local via localStorage",
+          "Exportação de log em formato .log",
+          "100% client-side, sem envio de dados a servidores"
+        ],
+        "author": {
+          "@id": "https://nickpass.vercel.app/#creator"
+        },
+        "creator": {
+          "@id": "https://nickpass.vercel.app/#creator"
+        },
+        "image": "https://nickpass.vercel.app/og-image.jpg"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nickpass.vercel.app/#creator",
+        "name": "gpsxpc",
+        "url": "https://github.com/gpsxpc",
+        "sameAs": ["https://github.com/gpsxpc"],
+        "knowsAbout": ["Python", "Segurança da Informação", "Desenvolvimento Web", "Automação"],
+        "description": "Desenvolvedor e idealizador do SecGen. Apaixonado por segurança digital, automação e ferramentas open source."
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nickpass.vercel.app/#webpage",
+        "url": "https://nickpass.vercel.app/",
+        "name": "SecGen — Gerador de Identidades e Senhas Seguras",
+        "description": "Gere senhas fortes e nicknames únicos com segurança criptográfica real, diretamente no seu browser.",
+        "inLanguage": "pt-BR",
+        "isPartOf": { "@id": "https://nickpass.vercel.app/#website" },
+        "about": { "@id": "https://nickpass.vercel.app/#app" },
+        "author": { "@id": "https://nickpass.vercel.app/#creator" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nickpass.vercel.app/#website",
+        "url": "https://nickpass.vercel.app/",
+        "name": "SecGen",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "HowTo",
+        "name": "Como gerar uma senha forte com o SecGen",
+        "description": "Passo a passo para gerar senhas criptograficamente seguras usando o SecGen.",
+        "totalTime": "PT30S",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Selecione a composição do charset",
+            "text": "Marque os checkboxes para definir quais tipos de caracteres sua senha deve conter: letras minúsculas, maiúsculas, números e/ou caracteres especiais."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Defina o comprimento",
+            "text": "Use o slider para escolher o comprimento da senha, de 8 a 64 caracteres. Recomendamos no mínimo 16 caracteres."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Clique em Gerar Senha Forte ou Gerar Nickname",
+            "text": "O SecGen utilizará a API crypto.getRandomValues() do seu browser para gerar um valor criptograficamente seguro com o charset configurado."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Copie o resultado",
+            "text": "Clique no botão Copiar para enviar o valor gerado para sua área de transferência. O registro é salvo automaticamente no log de auditoria local."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O SecGen armazena minhas senhas em algum servidor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O SecGen é 100% client-side. Todas as senhas são geradas diretamente no seu browser e nenhum dado é enviado a qualquer servidor. O log de auditoria é salvo apenas no localStorage do seu próprio dispositivo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como o SecGen garante a segurança das senhas geradas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O SecGen utiliza a API nativa crypto.getRandomValues() do browser, que é o padrão W3C para geração de números criptograficamente seguros — o equivalente ao módulo secrets do Python. Além disso, usa rejeição de viés (rejection sampling) para garantir distribuição uniforme dos caracteres."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o comprimento mínimo recomendado para uma senha segura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recomendamos no mínimo 16 caracteres usando letras maiúsculas, minúsculas, números e caracteres especiais. Isso resulta em mais de 95 bits de entropia, tornando ataques de força bruta computacionalmente inviáveis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que é entropia em senhas e por que ela importa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Entropia mede a imprevisibilidade de uma senha em bits, calculada como log2(tamanho_do_charset) × comprimento. Quanto maior a entropia, mais difícil é adivinhar ou quebrar a senha. O SecGen exibe o nível de força baseado nesse cálculo em tempo real."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Para que serve o log de auditoria do SecGen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O log de auditoria registra todas as gerações com timestamp, tipo (senha ou nickname), comprimento e valor gerado. Ele é armazenado localmente no localStorage do seu browser e pode ser exportado como arquivo .log para controle pessoal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre Gerar Senha e Gerar Nickname?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A opção Gerar Senha cria uma sequência aleatória pura com o charset escolhido. Já o Gerar Nickname combina palavras de um dicionário interno (como Cyber, Quantum, Ghost) com caracteres aleatórios, resultando em identificadores mais legíveis, mas ainda seguros."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background particles -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--purple" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--green" aria-hidden="true"></div>
+
+  <div class="app-wrapper">
+
+    <!-- ── HEADER ── -->
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo__icon">🔐</span>
+        <div>
+          <span class="logo__name">SecGen</span>
+          <span class="logo__tagline">Gerador Criptográfico de Identidades</span>
+        </div>
+      </div>
+      <div class="badge-secure">
+        <span class="badge-secure__dot"></span>
+        <span>crypto.getRandomValues()</span>
+      </div>
+    </header>
+
+    <!-- ── MAIN LAYOUT ── -->
+    <main class="app-main">
+
+      <!-- ── LEFT COLUMN: CONTROLES ── -->
+      <section class="panel panel--controls" aria-label="Parâmetros de geração">
+
+        <h2 class="panel__title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Parâmetros de Entropia
+        </h2>
+
+        <!-- Checkboxes -->
+        <fieldset class="fieldset" id="entropy-fieldset">
+          <legend class="fieldset__legend">Composição do charset</legend>
+
+          <label class="checkbox-card" id="label-lower">
+            <input type="checkbox" id="chk-lower" checked aria-describedby="desc-lower" />
+            <div class="checkbox-card__indicator"></div>
+            <div class="checkbox-card__content">
+              <span class="checkbox-card__title">Letras Minúsculas</span>
+              <span class="checkbox-card__sample" id="desc-lower">a b c … z</span>
+            </div>
+          </label>
+
+          <label class="checkbox-card" id="label-upper">
+            <input type="checkbox" id="chk-upper" checked aria-describedby="desc-upper" />
+            <div class="checkbox-card__indicator"></div>
+            <div class="checkbox-card__content">
+              <span class="checkbox-card__title">Letras Maiúsculas</span>
+              <span class="checkbox-card__sample" id="desc-upper">A B C … Z</span>
+            </div>
+          </label>
+
+          <label class="checkbox-card" id="label-digits">
+            <input type="checkbox" id="chk-digits" checked aria-describedby="desc-digits" />
+            <div class="checkbox-card__indicator"></div>
+            <div class="checkbox-card__content">
+              <span class="checkbox-card__title">Números</span>
+              <span class="checkbox-card__sample" id="desc-digits">0 1 2 … 9</span>
+            </div>
+          </label>
+
+          <label class="checkbox-card" id="label-specials">
+            <input type="checkbox" id="chk-specials" aria-describedby="desc-specials" />
+            <div class="checkbox-card__indicator"></div>
+            <div class="checkbox-card__content">
+              <span class="checkbox-card__title">Caracteres Especiais</span>
+              <span class="checkbox-card__sample" id="desc-specials">! @ # $ % ^ & *</span>
+            </div>
+          </label>
+        </fieldset>
+
+        <!-- Slider de Comprimento -->
+        <div class="slider-section">
+          <div class="slider-section__header">
+            <label class="slider-section__label" for="slider-length">Comprimento</label>
+            <output class="slider-section__value" id="length-output" for="slider-length">16</output>
+          </div>
+          <input
+            type="range"
+            id="slider-length"
+            class="slider"
+            min="8"
+            max="64"
+            value="16"
+            step="1"
+            aria-valuemin="8"
+            aria-valuemax="64"
+            aria-valuenow="16"
+          />
+          <div class="slider-section__ticks" aria-hidden="true">
+            <span>8</span><span>16</span><span>32</span><span>48</span><span>64</span>
+          </div>
+        </div>
+
+        <!-- Charset Preview -->
+        <div class="charset-preview" id="charset-preview" aria-live="polite" aria-label="Conjunto de caracteres atual">
+          <span class="charset-preview__label">Charset ativo:</span>
+          <span class="charset-preview__value" id="charset-display">a-z A-Z 0-9</span>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="action-buttons">
+          <button class="btn btn--nickname" id="btn-nickname" type="button" aria-label="Gerar nickname aleatório">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Gerar Nickname
+          </button>
+          <button class="btn btn--password" id="btn-password" type="button" aria-label="Gerar senha forte">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Gerar Senha Forte
+          </button>
+        </div>
+
+      </section>
+
+      <!-- ── RIGHT COLUMN: RESULTADO + HISTÓRICO ── -->
+      <div class="right-column">
+
+        <!-- Resultado -->
+        <section class="panel panel--result" aria-label="Resultado gerado">
+          <div class="result-type-badge" id="result-type-badge">— Aguardando —</div>
+
+          <div class="result-display" id="result-display" aria-live="polite" role="status">
+            <span class="result-display__placeholder" id="result-placeholder">
+              Clique em um dos botões para gerar
+            </span>
+            <span class="result-display__value" id="result-value" aria-label="Valor gerado"></span>
+          </div>
+
+          <!-- Barra de Força -->
+          <div class="strength-bar-wrapper" id="strength-wrapper" aria-hidden="true">
+            <div class="strength-bar" id="strength-bar">
+              <div class="strength-bar__fill" id="strength-fill"></div>
+            </div>
+            <span class="strength-label" id="strength-label"></span>
+          </div>
+
+          <!-- Ações do resultado -->
+          <div class="result-actions">
+            <button class="btn-icon" id="btn-copy" type="button" disabled aria-label="Copiar para área de transferência">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copiar
+            </button>
+            <button class="btn-icon btn-icon--refresh" id="btn-refresh" type="button" disabled aria-label="Gerar novamente o mesmo tipo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              Regerar
+            </button>
+          </div>
+
+          <!-- Status -->
+          <div class="status-bar" id="status-bar" role="alert" aria-live="assertive">
+            <span class="status-bar__dot" id="status-dot"></span>
+            <span id="status-msg">Aguardando geração...</span>
+          </div>
+        </section>
+
+        <!-- Painel de Histórico / Auditoria -->
+        <section class="panel panel--history" aria-label="Histórico de auditoria">
+          <div class="panel__title-row">
+            <h2 class="panel__title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Auditoria Local
+            </h2>
+            <div class="history-actions">
+              <button class="btn-text" id="btn-clear-history" type="button" aria-label="Limpar histórico">Limpar</button>
+              <button class="btn-text btn-text--accent" id="btn-export-log" type="button" aria-label="Exportar log como arquivo .log">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Exportar .log
+              </button>
+            </div>
+          </div>
+
+          <div class="history-list" id="history-list" role="log" aria-label="Entradas de auditoria" aria-live="polite">
+            <div class="history-empty" id="history-empty">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              <p>Nenhum registro ainda.<br/>Gere uma senha ou nickname para começar.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- ── SEÇÃO FAQ (GEO: conteúdo estruturado para LLMs e spiders) ── -->
+    <section class="faq-section" id="faq" aria-label="Perguntas Frequentes sobre segurança de senhas">
+      <div class="faq-section__inner">
+        <h2 class="faq-section__title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          Perguntas Frequentes
+        </h2>
+        <div class="faq-grid">
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">O SecGen armazena minhas senhas em algum servidor?</summary>
+            <p class="faq-item__answer">Não. O SecGen é <strong>100% client-side</strong>. Todas as senhas são geradas diretamente no seu browser e nenhum dado é transmitido a qualquer servidor. O log de auditoria é salvo apenas no <code>localStorage</code> do seu próprio dispositivo.</p>
+          </details>
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">Como o SecGen garante a segurança das senhas?</summary>
+            <p class="faq-item__answer">Utilizamos a API nativa <code>crypto.getRandomValues()</code> do browser — o padrão W3C para geração de números criptograficamente seguros, equivalente ao módulo <code>secrets</code> do Python. Aplicamos também <em>rejection sampling</em> para eliminar viés estatístico.</p>
+          </details>
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">Qual comprimento mínimo para uma senha segura?</summary>
+            <p class="faq-item__answer">Recomendamos no mínimo <strong>16 caracteres</strong> com letras maiúsculas, minúsculas, números e caracteres especiais. Isso resulta em mais de 95 bits de entropia, tornando ataques de força bruta computacionalmente inviáveis.</p>
+          </details>
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">O que é entropia e por que ela importa?</summary>
+            <p class="faq-item__answer">Entropia mede a imprevisibilidade de uma senha em bits: <code>H = log₂(charset) × comprimento</code>. Quanto maior, mais difícil de quebrar. O SecGen calcula e exibe a força da sua senha em tempo real usando essa fórmula.</p>
+          </details>
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">Para que serve o log de auditoria?</summary>
+            <p class="faq-item__answer">O log registra cada geração com timestamp, tipo (senha ou nickname), comprimento e valor. É salvo localmente no <code>localStorage</code> e pode ser exportado como arquivo <code>.log</code> para controle pessoal de credenciais geradas.</p>
+          </details>
+
+          <details class="faq-item" name="secgen-faq">
+            <summary class="faq-item__question">Qual a diferença entre Senha e Nickname?</summary>
+            <p class="faq-item__answer"><strong>Senha:</strong> sequência aleatória pura com o charset configurado. <strong>Nickname:</strong> combina palavras do dicionário interno (Cyber, Quantum, Ghost…) com caracteres aleatórios — mais legível, mas ainda seguro criptograficamente.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="app-footer">
+      <p>100% client-side &bull; Seus dados nunca saem do seu browser &bull; Powered by <code>crypto.getRandomValues()</code></p>
+      <p class="app-footer__signature">
+        Ideia &amp; Conceito por
+        <a
+          href="https://github.com/gpsxpc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-github-link"
+          aria-label="Perfil do criador no GitHub"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+          @gpsxpc
+        </a>
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
